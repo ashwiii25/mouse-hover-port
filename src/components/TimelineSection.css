@@ -1,0 +1,160 @@
+.timeline-section {
+  padding: 6rem 2rem;
+  background-color: var(--pure-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.timeline-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  padding: 4rem 0;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  background-color: var(--deep-black);
+  border: 2px solid var(--comic-yellow);
+}
+
+.timeline-item {
+  width: 50%;
+  padding: 2rem;
+  position: relative;
+  display: flex;
+}
+
+.timeline-item.left {
+  left: 0;
+  justify-content: flex-end;
+  padding-right: 4rem;
+}
+
+.timeline-item.right {
+  left: 50%;
+  justify-content: flex-start;
+  padding-left: 4rem;
+}
+
+/* Connector Dot */
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  background-color: var(--crimson-red);
+  border: 4px solid var(--deep-black);
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.timeline-item.left::after {
+  right: -12px;
+}
+
+.timeline-item.right::after {
+  left: -12px;
+}
+
+.timeline-content {
+  background-color: var(--soft-gray);
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-year {
+  position: absolute;
+  top: -15px;
+  background: var(--deep-black);
+  color: var(--comic-yellow);
+  padding: 0.2rem 1rem;
+  border: 2px solid var(--pure-white);
+}
+
+.timeline-item.left .timeline-year {
+  right: 20px;
+}
+
+.timeline-item.right .timeline-year {
+  left: 20px;
+}
+
+.timeline-title {
+  font-family: var(--font-comic);
+  font-size: 2rem;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--deep-black);
+}
+
+.timeline-desc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.action-bubble {
+  position: absolute;
+  bottom: -20px;
+  background: var(--electric-blue);
+  color: var(--deep-black);
+  padding: 0.5rem 1rem;
+  border: 4px solid var(--deep-black);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0px var(--deep-black);
+}
+
+.timeline-item.left .action-bubble {
+  left: 20px;
+}
+
+.timeline-item.right .action-bubble {
+  right: 20px;
+}
+
+/* Comic Motion Lines behind the panels */
+.motion-lines {
+  position: absolute;
+  top: 50%;
+  width: 100px;
+  height: 80%;
+  transform: translateY(-50%);
+  background-image: repeating-linear-gradient(90deg, var(--deep-black), var(--deep-black) 2px, transparent 2px, transparent 10px);
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.timeline-item.left .motion-lines {
+  right: 0;
+}
+
+.timeline-item.right .motion-lines {
+  left: 0;
+}
+
+@media (max-width: 768px) {
+  .timeline-line {
+    left: 30px;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    left: 0 !important;
+    padding-left: 80px !important;
+    padding-right: 20px !important;
+    justify-content: flex-start;
+  }
+  
+  .timeline-item::after {
+    left: 18px !important;
+  }
+}

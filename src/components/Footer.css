@@ -1,0 +1,60 @@
+.hud-footer {
+  background-color: var(--deep-black);
+  border-top: 4px solid var(--electric-blue);
+  padding: 1rem 2rem;
+  box-shadow: inset 0 10px 20px rgba(0, 212, 255, 0.1);
+  position: relative;
+  z-index: 20;
+}
+
+.hud-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hud-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.status-label {
+  color: var(--soft-gray);
+}
+
+.status-value {
+  color: var(--pixel-green);
+  animation: pulse 2s infinite;
+}
+
+.social {
+  gap: 1.5rem;
+}
+
+.hud-icon {
+  color: var(--pure-white);
+  transition: all 0.2s;
+}
+
+.hud-icon:hover {
+  color: var(--comic-yellow);
+  transform: translateY(-5px);
+  filter: drop-shadow(0 0 5px var(--comic-yellow));
+}
+
+.copyright {
+  color: var(--soft-gray);
+  font-size: 0.7rem;
+}
+
+@media (max-width: 768px) {
+  .hud-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

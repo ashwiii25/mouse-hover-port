@@ -1,0 +1,73 @@
+:root {
+  /* Color Palette */
+  --deep-black: #0D0D0D;
+  --comic-yellow: #FFD600;
+  --electric-blue: #00D4FF;
+  --pixel-green: #00FF99;
+  --crimson-red: #FF4D4D;
+  --pure-white: #FFFFFF;
+  --soft-gray: #EAEAEA;
+
+  /* Fonts */
+  --font-comic: 'Bangers', cursive;
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--deep-black);
+  color: var(--pure-white);
+  overflow-x: hidden;
+}
+
+/* Global Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-comic);
+  letter-spacing: 2px;
+}
+
+/* Custom Scrollbar for Retro Feel */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--deep-black);
+  border-left: 2px solid var(--soft-gray);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--comic-yellow);
+  border: 2px solid var(--deep-black);
+}
+
+/* Utilities */
+.pixel-text {
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+/* Comic Section Divider */
+.section-divider {
+  width: 100%;
+  height: 20px;
+  background: var(--deep-black);
+  background-image: 
+    linear-gradient(135deg, var(--comic-yellow) 25%, transparent 25%),
+    linear-gradient(225deg, var(--comic-yellow) 25%, transparent 25%);
+  background-position: left top;
+  background-size: 20px 20px;
+  position: relative;
+  z-index: 20;
+  border-bottom: 4px solid var(--deep-black);
+}
